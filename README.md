@@ -287,5 +287,5 @@ medicare-agentic-rag/
 
 ## Author
 
-Ahmad Mourad
+Ahmed Mourad
 [workwithahmedm@gmail.com](mailto:workwithahmedm@gmail.com)
