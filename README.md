@@ -17,7 +17,7 @@ FastAPI, scikit-learn, and vanilla JavaScript, and it ships with 163 automated t
 
 ## Demo
 
-The walkthrough recording below (1 min 43 sec) shows the site sections, price and dosage lookups, a booking form filled from chat, a demo checkout form, and a grounded medical answer.
+The walkthrough recording below (2 min 21 sec) shows the site sections, live MedlinePlus medical RAG answers, local knowledge base guardrails, medicine price lookups, automated clinic booking forms filled from chat, automated pharmacy demo checkouts, and contact navigation.
 
 ![Demo recording](demo/chatmedic-demo.gif)
 
