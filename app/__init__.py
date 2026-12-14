@@ -1,1 +1,1 @@
-"""MediCare assistant application package."""
+"""ChatMedic assistant application package."""

@@ -46,7 +46,7 @@ def fetch_medlineplus(query: str, timeout: float | None = None) -> dict[str, str
         with httpx.Client(
             timeout=timeout or settings.medlineplus_timeout,
             follow_redirects=True,
-            headers={"User-Agent": "MediCareAssistant/1.0"},
+            headers={"User-Agent": "ChatMedicAssistant/1.0"},
         ) as client:
             response = client.get(NLM_SEARCH_URL, params=params)
             response.raise_for_status()

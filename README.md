@@ -1,4 +1,4 @@
-# MediCare Assistant
+# ChatMedic Assistant
 
 A small medical web assistant that answers questions **and performs the matching interface action**.
 Ask for a dentist and the booking form opens with the clinic, name, date, and time already filled in.
@@ -13,15 +13,15 @@ FastAPI, scikit-learn, and vanilla JavaScript, and it ships with 163 automated t
 [![Tests](https://img.shields.io/badge/tests-163%20passing-brightgreen)](#testing)
 [![No build step](https://img.shields.io/badge/frontend-vanilla%20JS-f7df1e)](#frontend)
 
-![MediCare Assistant home page](screenshots/home.png)
+![ChatMedic Assistant home page](screenshots/home.png)
 
 ## Demo
 
 The walkthrough recording below (1 min 43 sec) shows the site sections, price and dosage lookups, a booking form filled from chat, a demo checkout form, and a grounded medical answer.
 
-![Demo recording](demo/medicare-demo.gif)
+![Demo recording](demo/chatmedic-demo.gif)
 
-[Watch the MP4 version](demo/medicare-demo.mp4)
+[Watch the MP4 version](demo/chatmedic-demo.mp4)
 
 ## What it does
 
@@ -127,8 +127,8 @@ Browser
 Requires Python 3.12 or newer. Node is only needed if you want to syntax-check the frontend.
 
 ```bash
-git clone https://github.com/ahmadmourad/medicare-agentic-rag.git
-cd medicare-agentic-rag
+git clone https://github.com/ahmadmourad/chatmedic-agentic-rag.git
+cd chatmedic-agentic-rag
 python3.12 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -235,7 +235,7 @@ cp Frontend/data.js /tmp/data.mjs && node --check /tmp/data.mjs
 ## Project structure
 
 ```text
-medicare-agentic-rag/
+chatmedic-agentic-rag/
 ├── app/
 │   ├── main.py              FastAPI app, middleware, routes
 │   ├── config.py            Environment settings

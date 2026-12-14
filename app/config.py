@@ -19,7 +19,7 @@ class Settings(BaseSettings):
 
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
-    app_name: str = "MediCare Assistant"
+    app_name: str = "ChatMedic Assistant"
     frontend_dir: Path = BASE_DIR / "Frontend"
     docs_path: Path = BASE_DIR / "app" / "knowledge" / "docs.md"
     feedback_path: Path = BASE_DIR / "data" / "feedback.jsonl"

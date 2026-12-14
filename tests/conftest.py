@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-_TMP = tempfile.mkdtemp(prefix="medicare-tests-")
+_TMP = tempfile.mkdtemp(prefix="chatmedic-tests-")
 atexit.register(shutil.rmtree, _TMP, True)
 os.environ["MEDLINEPLUS_ENABLED"] = "false"
 os.environ["RATE_LIMIT_PER_MINUTE"] = "0"

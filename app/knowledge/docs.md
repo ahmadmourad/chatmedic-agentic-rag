@@ -1,8 +1,8 @@
-# MediCare Health Partner
+# ChatMedic Health Partner
 
-## About MediCare
+## About ChatMedic
 
-MediCare is an online health partner that combines clinic appointment booking with an online pharmacy. You can browse six specialist clinics, reserve a visit, check medicine prices, and place a demo order for delivery. The assistant on the website answers questions about the service and general health topics. MediCare is not an emergency service and does not replace a doctor.
+ChatMedic is an online health partner that combines clinic appointment booking with an online pharmacy. You can browse six specialist clinics, reserve a visit, check medicine prices, and place a demo order for delivery. The assistant on the website answers questions about the service and general health topics. ChatMedic is not an emergency service and does not replace a doctor.
 
 ## Website sections
 
@@ -72,7 +72,7 @@ Delivery in Cairo and Giza is same day for orders placed before 18:00. Delivery 
 ## Contact
 
 - Phone: +20 100 000 0000
-- Email: hello@medicare.example
+- Email: hello@chatmedic.example
 - Address: 12 Nile Street, Cairo, Egypt
 - Clinic hours: every day from 9:00 to 21:00
 - Pharmacy hours: every day from 9:00 to 23:00
@@ -104,8 +104,8 @@ For medical questions the assistant retrieves the most relevant sections from th
 - Can I pay with a card? The website shows a demo checkout only. Real orders are paid cash on delivery.
 - What are your opening hours? Clinics open 9:00-21:00 and the pharmacy 9:00-23:00, every day.
 - Can I cancel an appointment? Yes, call the clinic at least two hours before the appointment.
-- Is MediCare for emergencies? No. For emergencies call your local emergency services or go to the nearest emergency room.
+- Is ChatMedic for emergencies? No. For emergencies call your local emergency services or go to the nearest emergency room.
 
 ## Safety and privacy
 
-MediCare gives general health information only. It does not diagnose conditions, prescribe medicines, or replace a qualified clinician. Prescription medicines are dispensed only after a pharmacist checks a valid prescription. Do not share sensitive medical details in the chat. The demo stores no payment card data. If you have an emergency, call local emergency services immediately.
+ChatMedic gives general health information only. It does not diagnose conditions, prescribe medicines, or replace a qualified clinician. Prescription medicines are dispensed only after a pharmacist checks a valid prescription. Do not share sensitive medical details in the chat. The demo stores no payment card data. If you have an emergency, call local emergency services immediately.
