@@ -584,6 +584,18 @@ section {
     color: var(--white);
 }
 
+.site-footer a {
+    color: var(--white);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+    color: var(--teal-100);
+}
+
 .modal {
     display: none;
     position: fixed;
